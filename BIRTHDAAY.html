@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Wania ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#fff0f3,#ffe5ec);
+overflow-x:hidden;
+}
+
+/* Floating Hearts */
+.heart{
+position:fixed;
+bottom:-50px;
+font-size:25px;
+animation:float 8s linear infinite;
+opacity:.7;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+opacity:0;
+}
+100%{
+transform:translateY(-110vh);
+opacity:1;
+}
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+color:#c1121f;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:700px;
+font-size:1.2rem;
+line-height:1.8;
+}
+
+.btn{
+margin-top:25px;
+padding:14px 35px;
+border:none;
+border-radius:40px;
+background:#c1121f;
+color:white;
+cursor:pointer;
+font-size:1rem;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+.message{
+padding:100px 10%;
+text-align:center;
+}
+
+.message-box{
+background:white;
+padding:40px;
+border-radius:25px;
+max-width:800px;
+margin:auto;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.message h2{
+color:#c1121f;
+margin-bottom:20px;
+}
+
+.message p{
+line-height:1.9;
+font-size:1.1rem;
+}
+
+footer{
+background:#c1121f;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<div class="heart" style="left:10%">❤️</div>
+<div class="heart" style="left:25%;animation-delay:2s">🌹</div>
+<div class="heart" style="left:40%;animation-delay:4s">❤️</div>
+<div class="heart" style="left:60%;animation-delay:1s">🌹</div>
+<div class="heart" style="left:80%;animation-delay:3s">❤️</div>
+
+<section class="hero">
+<h1>Happy Birthday Wania ❤️</h1>
+
+<p>
+Today is all about celebrating the wonderful person you are.
+May your life always be filled with happiness, success, laughter,
+and beautiful memories.
+</p>
+
+<button class="btn" onclick="showMessage()">
+Open Birthday Surprise 🎁
+</button>
+</section>
+
+<section class="message">
+
+<div class="message-box">
+
+<h2>A Special Message For You 💌</h2>
+
+<p>
+Dear Wania,
+
+<br><br>
+
+Happy Birthday! 🎂❤️
+
+May every moment of your life be filled with joy, peace,
+and countless reasons to smile.
+
+You deserve all the happiness in the world and I hope this
+new year of your life brings beautiful memories, success,
+and endless blessings.
+
+Keep shining, keep smiling, and stay amazing.
+
+<br><br>
+
+✨ Once Again Happy Birthday ✨
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+Made With ❤️ For Wania <br>
+Developer Abdullah Zaman
+</footer>
+
+<script>
+function showMessage(){
+alert("Happy Birthday Wania ❤️🎂");
+}
+</script>
+
+</body>
+</html>
